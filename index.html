@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171916">
+  <meta name="description" content="دليل رجل العربي لتمارين وزن الجسم. اختر التمرين بحسب مستواك ووقتك وأدواتك، وتعلّم الحركة بالرسم والشرح.">
+  <title>ساحة رجل | دليل الكالستنكس</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/yard.webp">
+  <script defer src="exercises.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#exercises">انتقل إلى التمارين</a>
+  <header class="top"><div class="wrap header">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true">ر</span><strong>ساحة رجل</strong></a>
+    <nav aria-label="التنقل الرئيسي"><a href="#exercises">التمارين</a><a href="#programs">خطط التدريب</a><a href="https://rajol.com" class="parent">موقع رجل</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="assets/yard.webp" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">دليل الكالستنكس بالعربي</p>
+        <h1 id="hero-title">تمرّن <em>بوزن جسمك.</em></h1>
+        <p class="hero-desc">تعلّم الضغط والقرفصاء والعقلة خطوةً خطوة. واختر تمرينك بحسب قوتك ووقتك وما في متناول يدك.</p>
+        <div class="actions"><a class="button primary" href="#exercises">تصفّح التمارين <span aria-hidden="true">↓</span></a><a class="button outline" href="#programs">ابدأ بخطة</a></div>
+      </div>
+    </section>
+    <div class="facts"><div class="wrap fact-row">
+      <div><strong id="total">١٢</strong><span>تمرينًا مصوّرًا</span></div>
+      <div><strong>٣</strong><span>مستويات للتدرّج</span></div>
+      <div><strong>٨–٢٠</strong><span>دقيقة للخطط المقترحة</span></div>
+    </div></div>
+    <section class="wrap section" id="exercises">
+      <div class="section-title"><div><p class="eyebrow">دليل الحركات</p><h2>مكتبة التمارين</h2></div><label class="search"><span class="visually-hidden">ابحث عن تمرين أو عضلة</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="query" placeholder="ابحث عن تمرين أو عضلة"></label></div>
+      <form id="filters" aria-label="تصفية التمارين">
+        <label>المستوى<select name="level"><option value="">كل المستويات</option></select></label>
+        <label>الأداة<select name="tool"><option value="">كل الأدوات</option></select></label>
+        <label>العضلات<select name="muscle"><option value="">كل العضلات</option></select></label>
+        <label>الفئة العمرية<select name="age"><option value="">كل الفئات</option></select></label>
+        <label>الوقت المتاح<select name="time"><option value="">أي مدة</option></select></label>
+      </form>
+      <div class="result-row"><p id="count" role="status"></p><button type="button" id="reset" hidden>مسح التصفية</button></div>
+      <p id="age-tip" class="age-tip" hidden></p>
+      <div id="cards" class="cards"></div>
+      <noscript><p>فعّل JavaScript لتصفية التمارين وفتح شرحها.</p></noscript>
+    </section>
+    <section class="program-section" id="programs"><div class="wrap section">
+      <div class="section-title"><div><p class="eyebrow">من هنا تبدأ</p><h2>خطط التدريب</h2></div></div>
+      <p class="section-desc">مدد تقريبية تشمل الإحماء والراحة. اضغط على اسم أي تمرين لتراجع طريقة أدائه.</p>
+      <div id="plans" class="plans"></div>
+      <aside class="guide"><h3>قبل أول مجموعة</h3><p>ابدأ بحركة سهلة لبضع دقائق. خذ راحة حتى يعود نَفَسك إلى طبيعته، واختم المجموعة قبل أن تتغيّر طريقة أدائك. إذا شعرت بألم حاد أو دوار فتوقّف. عند وجود إصابة أو حالة صحية تؤثر في التدريب، استشر مختصًا في اختيار التمارين.</p></aside>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer"><a class="brand" href="#"><span class="mark" aria-hidden="true">ر</span><strong>ساحة رجل</strong></a><div><a href="https://rajol.com">موقع رجل</a><a href="https://www.acefitness.org/resources/everyone/exercise-library/">مرجع الحركات</a><a href="https://www.cdc.gov/physical-activity-basics/guidelines/">مرجع النشاط حسب العمر</a></div></div></footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-close"><button type="submit" autofocus aria-label="إغلاق الشرح">×</button></form>
+    <div id="detail-body"></div>
+  </dialog>
+</body>
+</html>
